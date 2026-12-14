@@ -1,0 +1,9 @@
+{
+ "schemaVersion":1,"name":"Grizzly 월영","visibility":"public",
+ "summary":"《남주의 첫날밤을 가져버렸다》에서 영감을 받은 월영 그림자극. 달빛 아래 차선책과 이번을 붉은 실로 잇는 다크 테마입니다.",
+ "tags":["밤밤밤","남주의 첫날밤을 가져버렸다","월영","그림자극","다크"],
+ "kthemePath":"ios/grizzly-wolyeong.ktheme","androidDir":"android",
+ "androidSplashPath":"android/app/src/main/theme/drawable-xxhdpi/theme_splash_image.png",
+ "previews":{"icon":"previews/theme-icon.png","chat":"previews/chat.jpg","passcode":"previews/passcode.jpg","splash":"previews/splash.jpg"},
+ "creditsPath":"CREDITS.md"
+}
