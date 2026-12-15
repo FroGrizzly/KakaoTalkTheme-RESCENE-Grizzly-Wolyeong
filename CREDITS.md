@@ -1,4 +1,4 @@
-# Grizzly 월영 1.0.0 이미지 출처
+# 밤밤밤 월영 1.0.0 이미지 출처
 
 FroGrizzly · KakaoTalk Theme Studio · 2026-12-14
 
